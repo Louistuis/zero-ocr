@@ -4,7 +4,7 @@ Select anything on your Mac's screen and its text lands on your clipboard. Zero 
 [Xiaomi-OCR-0](https://huggingface.co/xiaomi-research/Xiaomi-OCR-0), a 0.8B vision model, entirely on
 your Mac. Nothing is uploaded.
 
-**[zero.lou15.com](https://zero.lou15.com)** · Download for [Apple silicon](https://github.com/Louistuis/zero-ocr/releases/latest/download/Zero-OCR.dmg) or [Intel](https://github.com/Louistuis/zero-ocr/releases/latest/download/Zero-OCR-Intel.dmg) · MIT
+**[zero.lou15.com](https://zero.lou15.com)** · Download for [Apple silicon](https://github.com/Louistuis/zero-ocr/releases/latest/download/Zero-OCR.dmg) or [Intel](https://github.com/Louistuis/zero-ocr/releases/latest/download/Zero-OCR-Intel.dmg) · [MITNC-1.0](LICENSE)
 
 ## Use it
 
@@ -131,4 +131,4 @@ Needs only the Command Line Tools (no Xcode).
 
 ## License
 
-MIT © 2026 Louis Nordbø. The model weights are downloaded separately and keep their own Apache-2.0 license.
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE) © 2026 Louis Nordbø. The model weights are downloaded separately and keep their own Apache-2.0 license.

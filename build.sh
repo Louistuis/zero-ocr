@@ -110,7 +110,7 @@ cat > "$APP/Contents/Info.plist" <<PLIST
     <key>CFBundlePackageType</key>        <string>APPL</string>
     <key>CFBundleShortVersionString</key> <string>$VERSION</string>
     <key>CFBundleVersion</key>            <string>$VERSION</string>
-    <key>NSHumanReadableCopyright</key>   <string>© 2026 Louis Nordbø. MIT licensed.</string>
+    <key>NSHumanReadableCopyright</key>   <string>© 2026 Louis Nordbø. Licensed under MITNC-1.0.</string>
     <key>LSMinimumSystemVersion</key>     <string>14.0</string>
     <key>LSArchitecturePriority</key>     <array><string>$ARCH</string></array>
     <key>NSSupportsAutomaticGraphicsSwitching</key> <true/>
